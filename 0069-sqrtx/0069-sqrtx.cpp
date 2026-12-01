@@ -1,18 +1,11 @@
 class Solution {
 public:
     int mySqrt(int x) {
-        long left=1, right=x;
-        int ans = 0;
-        while(left<=right) {
-            long mid = left + (right - left) / 2;
+        long long n=1;
+        while((n*n)<=x)
+        n++;
 
-            if(mid * mid <= x) {
-                ans = mid;
-                left = mid + 1;
-            } else {
-                right = mid - 1;
-            }
-        }
-        return x == 0 ? 0 : ans;
+        return n-1;
+        
     }
 };

@@ -101,6 +101,7 @@ Right now, I’m focused on:
 | [0704-binary-search](https://github.com/divergentbeats/Leetcodeprogress/tree/main/0704-binary-search/) | Easy |
 | [0724-find-pivot-index](https://github.com/divergentbeats/Leetcodeprogress/tree/main/0724-find-pivot-index/) | Easy |
 | [0739-daily-temperatures](https://github.com/divergentbeats/divergentbeats/tree/main/0739-daily-temperatures/) | Medium |
+| [0832-flipping-an-image](https://github.com/divergentbeats/divergentbeats/tree/main/0832-flipping-an-image/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/divergentbeats/divergentbeats/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0867-transpose-matrix](https://github.com/divergentbeats/divergentbeats/tree/main/0867-transpose-matrix/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/divergentbeats/divergentbeats/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -130,6 +131,7 @@ Right now, I’m focused on:
 | [0392-is-subsequence](https://github.com/divergentbeats/divergentbeats/tree/main/0392-is-subsequence/) | Easy |
 | [0443-string-compression](https://github.com/divergentbeats/divergentbeats/tree/main/0443-string-compression/) | Medium |
 | [0455-assign-cookies](https://github.com/divergentbeats/Leetcodeprogress/tree/main/0455-assign-cookies/) | Easy |
+| [0832-flipping-an-image](https://github.com/divergentbeats/divergentbeats/tree/main/0832-flipping-an-image/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/divergentbeats/Leetcodeprogress/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/divergentbeats/divergentbeats/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/divergentbeats/Leetcodeprogress/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
@@ -290,6 +292,7 @@ Right now, I’m focused on:
 | [0342-power-of-four](https://github.com/divergentbeats/divergentbeats/tree/main/0342-power-of-four/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/divergentbeats/divergentbeats/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0389-find-the-difference](https://github.com/divergentbeats/divergentbeats/tree/main/0389-find-the-difference/) | Easy |
+| [0832-flipping-an-image](https://github.com/divergentbeats/divergentbeats/tree/main/0832-flipping-an-image/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/divergentbeats/divergentbeats/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/divergentbeats/divergentbeats/tree/main/1486-xor-operation-in-an-array/) | Easy |
 ## Pigeonhole Principle
@@ -398,12 +401,14 @@ Right now, I’m focused on:
 | ------- | ------- |
 | [0073-set-matrix-zeroes](https://github.com/divergentbeats/divergentbeats/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/divergentbeats/divergentbeats/tree/main/0074-search-a-2d-matrix/) | Medium |
+| [0832-flipping-an-image](https://github.com/divergentbeats/divergentbeats/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/divergentbeats/divergentbeats/tree/main/0867-transpose-matrix/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/divergentbeats/divergentbeats/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0412-fizz-buzz](https://github.com/divergentbeats/divergentbeats/tree/main/0412-fizz-buzz/) | Easy |
+| [0832-flipping-an-image](https://github.com/divergentbeats/divergentbeats/tree/main/0832-flipping-an-image/) | Easy |
 | [0867-transpose-matrix](https://github.com/divergentbeats/divergentbeats/tree/main/0867-transpose-matrix/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/divergentbeats/divergentbeats/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/divergentbeats/divergentbeats/tree/main/1929-concatenation-of-array/) | Easy |

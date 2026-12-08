@@ -2,26 +2,24 @@ class Solution {
 public:
     int longestPalindrome(string s) {
         unordered_map<char,int> mp;
-        int count=0;
-        int flag=0;
+
         for(int i=0;i<s.size();i++)
         {
             mp[s[i]]++;
         }
-        for(auto &p : mp)
+        int length=0;
+        int oddcount=0;
+
+        for(auto x:mp)
         {
-           int freq=p.second;
-            if(freq %2==0)
-            count=count+freq;
-            else
-            {
-                flag=1;
-                count=count+(freq-1);
-            }
+            if(x.second%2!=0)
+            oddcount=1;
+            length+=(x.second/2)*2;
         }
-        if(flag==1)
-        count=count+1;
-        return count;
+        if(oddcount)
+        length+=1;
+
+        return length;
 
         
     }

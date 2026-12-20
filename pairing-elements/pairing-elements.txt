@@ -1,0 +1,15 @@
+class Solution {
+  public:
+    vector<vector<int>> arrayOfPairs(vector<int>& arr) {
+        // code here
+        vector<vector<int>> p;
+        int i=0, j=arr.size()-1;
+        while(i<=j)
+        {
+            p.push_back({arr[i],arr[j]});
+            i++,j--;
+        }
+        
+        return p;
+    }
+};

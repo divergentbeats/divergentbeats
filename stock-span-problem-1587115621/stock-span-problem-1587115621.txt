@@ -1,0 +1,21 @@
+class Solution {
+  public:
+    vector<int> calculateSpan(vector<int>& arr) {
+        int n=arr.size();
+        vector<int> ans(n,1);
+        for(int i=0;i<n;i++)
+        {
+            int count=1;
+            int j=i-1;
+            while(j>=0 && arr[j]<=arr[i])
+            {
+                count+=ans[j];
+                j=j-ans[j];
+            }
+            ans[i]=count;
+        }
+        
+        return ans;
+        
+    }
+};

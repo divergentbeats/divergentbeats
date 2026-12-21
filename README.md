@@ -118,6 +118,7 @@ Right now, I’m focused on:
 | [1929-concatenation-of-array](https://github.com/divergentbeats/divergentbeats/tree/main/1929-concatenation-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/divergentbeats/divergentbeats/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/divergentbeats/Leetcodeprogress/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/divergentbeats/divergentbeats/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -175,6 +176,7 @@ Right now, I’m focused on:
 | [0560-subarray-sum-equals-k](https://github.com/divergentbeats/Leetcodeprogress/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1512-number-of-good-pairs](https://github.com/divergentbeats/divergentbeats/tree/main/1512-number-of-good-pairs/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/divergentbeats/Leetcodeprogress/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/divergentbeats/divergentbeats/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -219,6 +221,7 @@ Right now, I’m focused on:
 | [0455-assign-cookies](https://github.com/divergentbeats/Leetcodeprogress/tree/main/0455-assign-cookies/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/divergentbeats/divergentbeats/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/divergentbeats/Leetcodeprogress/tree/main/2273-find-resultant-array-after-removing-anagrams/) | Easy |
+| [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/divergentbeats/divergentbeats/tree/main/2996-smallest-missing-integer-greater-than-sequential-prefix-sum/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |

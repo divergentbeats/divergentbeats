@@ -1,0 +1,17 @@
+class Solution {
+  public:
+    int firstOccurence(string& txt, string& pat) {
+        int n=pat.size();
+        if(n>txt.size())
+        return -1;
+        // code here
+        for(int i=0;i<=txt.size()-pat.size();i++)
+        {
+            string s=txt.substr(i,n);
+            if(s==pat)
+            return i;
+        }
+        
+        return -1;
+    }
+};
